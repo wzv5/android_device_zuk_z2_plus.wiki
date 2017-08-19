@@ -9,3 +9,5 @@
 - 端口：47073
 - 用户名和密码都为空
 
+代理来自：<https://github.com/sy618/hosts/blob/master/md/telegram.md>
+
